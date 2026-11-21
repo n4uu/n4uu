@@ -7,6 +7,16 @@ Blog: https://n4uu.github.io
 
 ## Writing
 
+**[PolinRider after TRON: the builds nobody read and where the index went](https://n4uu.github.io/2026/polinrider-tron-to-nullreceiver/)** (Nov 2026)
+JS-Confuser layered on javascript-obfuscator, decoded and dated build by build
+from the chain; the October loaders that point to BSC stages from Ethereum by
+block and position; and the wallet that pays the C2 bot's gas. The dead drops
+are read [live](https://n4uu.github.io/deaddrops/) every six hours.
+
+**[A DPRK RAT's changelog, read off the blockchain](https://n4uu.github.io/2026/polinrider-rat-changelog-on-chain/)** (Nov 2026)
+190 payloads PolinRider's loaders fetched from TRON and BSC, decrypted into a
+dated changelog of the DEV#POPPER RAT, a Python port and the operator's tests.
+
 **[Settle a payment: thirteen fake coding tests and one git hook](https://n4uu.github.io/2026/settle-a-payment-git-hook/)** (Nov 2026)
 Fake take-home tests, one per language, with a post-checkout hook that fires on
 the git command the README asks for, and the OtterCookie loader behind it,
@@ -39,7 +49,7 @@ For the DPRK work, one per stage:
 
 - **[graft](https://github.com/n4uu/graft)** finds compromised releases in npm dependency trees from the registry paper trail (provenance dropped, new publisher, a day-old dependency with an install script). No false positive at medium or above on real trees of 384 and 3,146 packages.
 - **[crumble](https://github.com/n4uu/crumble)** pulls config and C2 out of OtterCookie and related implants, decodes their socket.io traffic from pcap and ships the YARA, Sigma and Suricata rules I use.
-- **[prowl](https://github.com/n4uu/prowl)** pivots from ThreatFox seeds through URLhaus, certificate transparency, DNS and ASN data, scores what it finds and exports MISP and STIX.
+- **[prowl](https://github.com/n4uu/prowl)** pivots from ThreatFox seeds through URLhaus, certificate transparency, DNS and ASN data, scores what it finds and exports MISP and STIX, and reads the blockchain dead drops PolinRider's loaders resolve.
 
 Other things I built:
 [wraith](https://github.com/n4uu/wraith) (eBPF sensor for fileless execution and injection on Linux),
