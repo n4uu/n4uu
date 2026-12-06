@@ -7,6 +7,13 @@ Blog: https://n4uu.github.io
 
 ## Writing
 
+**[One wallet, six contracts: the Polygon address book behind a DPRK fake-interview RAT](https://n4uu.github.io/2026/ottercandy-polygon-address-book/)** (Dec 2026)
+The OtterCandy loader reads its C2 from a Polygon contract with five siblings,
+deployed in 37 seconds from wallets one funder paid, one per "team", plus one
+for the native collector. Their logs give every team's C2 since September,
+eight addresses on no feed. Also the module that patches MetaMask, Rabby,
+Trust, Phantom and TronLink inside Chrome's service worker cache.
+
 **[PolinRider after TRON: the builds nobody read and where the index went](https://n4uu.github.io/2026/polinrider-tron-to-nullreceiver/)** (Nov 2026)
 JS-Confuser layered on javascript-obfuscator, decoded and dated build by build
 from the chain; the October loaders that point to BSC stages from Ethereum by
@@ -49,7 +56,7 @@ For the DPRK work, one per stage:
 
 - **[graft](https://github.com/n4uu/graft)** finds compromised releases in npm dependency trees from the registry paper trail (provenance dropped, new publisher, a day-old dependency with an install script). No false positive at medium or above on real trees of 384 and 3,146 packages.
 - **[crumble](https://github.com/n4uu/crumble)** pulls config and C2 out of OtterCookie and related implants, decodes their socket.io traffic from pcap and ships the YARA, Sigma and Suricata rules I use.
-- **[prowl](https://github.com/n4uu/prowl)** pivots from ThreatFox seeds through URLhaus, certificate transparency, DNS and ASN data, scores what it finds and exports MISP and STIX, and reads the blockchain dead drops PolinRider's loaders resolve.
+- **[prowl](https://github.com/n4uu/prowl)** pivots from ThreatFox seeds through URLhaus, certificate transparency, DNS and ASN data, scores what it finds and exports MISP and STIX, and reads the blockchain dead drops PolinRider's loaders resolve and the Polygon contracts OtterCandy reads its C2 from.
 
 Other things I built:
 [wraith](https://github.com/n4uu/wraith) (eBPF sensor for fileless execution and injection on Linux),
