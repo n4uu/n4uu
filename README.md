@@ -43,6 +43,9 @@ alone, with the `curl` and `jq` to check every timestamp.
 - [SigmaHQ/sigma#6568](https://github.com/SigmaHQ/sigma/pull/6568): Sigma rules for the raw TCP backdoor (lock file, detached `ss_exec` tasking).
 - [Neo23x0/signature-base#434](https://github.com/Neo23x0/signature-base/pull/434): YARA that matches the obfuscated backdoor as distributed.
 - [Neo23x0/signature-base#437](https://github.com/Neo23x0/signature-base/pull/437): YARA for the "Settle a payment" git hook lure and its OtterCookie loader.
+- [Neo23x0/signature-base#439](https://github.com/Neo23x0/signature-base/pull/439): YARA for the PolinRider loader, strain A10.
+- [SigmaHQ/sigma#6721](https://github.com/SigmaHQ/sigma/pull/6721): Sigma rules for the OtterCandy wallet module (backups in the browser profile, the macOS headless bridge, the browser relaunch).
+- [Neo23x0/signature-base#445](https://github.com/Neo23x0/signature-base/pull/445): YARA for wallet extensions the OtterCandy module has already patched in the service worker cache.
 - Indicators reported to ThreatFox and URLhaus as n4uu.
 
 ## Vulnerability reports
