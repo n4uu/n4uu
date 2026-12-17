@@ -7,12 +7,18 @@ Blog: https://n4uu.github.io
 
 ## Writing
 
+**[OtterCandy's wallet module learned to change who you are paying](https://n4uu.github.io/2026/ottercandy-wallet-module-swaps-recipients/)** (Dec 2026)
+The December build served by team1's panel can rewrite the recipient of EVM,
+Solana and TRON transactions inside six wallet extensions before they ask for
+approval. Also the collector's new name, and the WordPress plugins and Polygon
+contract behind the rented ClickFix overlay: 63 panel domains since June.
+
 **[One wallet, six contracts: the Polygon address book behind a DPRK fake-interview RAT](https://n4uu.github.io/2026/ottercandy-polygon-address-book/)** (Dec 2026)
-The OtterCandy loader reads its C2 from a Polygon contract with five siblings,
-deployed in 37 seconds from wallets one funder paid, one per "team", plus one
-for the native collector. Their logs give every team's C2 since September,
-eight addresses on no feed. Also the module that patches MetaMask, Rabby,
-Trust, Phantom and TronLink inside Chrome's service worker cache.
+The six Polygon contracts the OtterCandy loaders and collector read their C2
+from, first found by Newton Paul, followed into November and watched live;
+the module that patches MetaMask, Rabby, Trust, Phantom and TronLink inside
+Chrome's service worker cache; the native collector; and what changed in the
+RAT since August.
 
 **[PolinRider after TRON: the builds nobody read and where the index went](https://n4uu.github.io/2026/polinrider-tron-to-nullreceiver/)** (Nov 2026)
 JS-Confuser layered on javascript-obfuscator, decoded and dated build by build
