@@ -11,7 +11,7 @@ Blog: https://n4uu.github.io
 The December build served by team1's panel can rewrite the recipient of EVM,
 Solana and TRON transactions inside six wallet extensions before they ask for
 approval. Also the collector's new name, and the WordPress plugins and Polygon
-contract behind the rented ClickFix overlay: 63 panel domains since June.
+contract behind the rented ClickFix overlay: 92 panel hosts since June.
 
 **[One wallet, six contracts: the Polygon address book behind a DPRK fake-interview RAT](https://n4uu.github.io/2026/ottercandy-polygon-address-book/)** (Dec 2026)
 The six Polygon contracts the OtterCandy loaders and collector read their C2
