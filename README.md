@@ -64,8 +64,8 @@ alone, with the `curl` and `jq` to check every timestamp.
 For the DPRK work, one per stage:
 
 - **[graft](https://github.com/n4uu/graft)** finds compromised releases in npm dependency trees from the registry paper trail (provenance dropped, new publisher, a day-old dependency with an install script). No false positive at medium or above on real trees of 384 and 3,146 packages.
-- **[crumble](https://github.com/n4uu/crumble)** pulls config and C2 out of OtterCookie and related implants, decodes their socket.io traffic from pcap and ships the YARA, Sigma and Suricata rules I use.
-- **[prowl](https://github.com/n4uu/prowl)** pivots from ThreatFox seeds through URLhaus, certificate transparency, DNS and ASN data, scores what it finds and exports MISP and STIX, and reads the blockchain dead drops PolinRider's loaders resolve and the Polygon contracts OtterCandy reads its C2 from.
+- **[crumble](https://github.com/n4uu/crumble)** pulls config and C2 out of OtterCookie, OtterCandy and PolinRider loaders (javascript-obfuscator, ES module configs, base91 string blobs), decodes their socket.io traffic from pcap and ships the YARA, Sigma and Suricata rules I use.
+- **[prowl](https://github.com/n4uu/prowl)** pivots from ThreatFox seeds through URLhaus, certificate transparency, DNS and ASN data, scores what it finds and exports MISP and STIX, and reads the blockchain dead drops the loaders resolve (PolinRider on Ethereum, TRON and BSC; OtterCandy and ErrTraffic on Polygon) for the [live page](https://n4uu.github.io/deaddrops/).
 
 Other things I built:
 [wraith](https://github.com/n4uu/wraith) (eBPF sensor for fileless execution and injection on Linux),
