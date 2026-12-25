@@ -7,6 +7,12 @@ Blog: https://n4uu.github.io
 
 ## Writing
 
+**[The ClickFix panel a DPRK team rents is run from the seller's own wallet](https://n4uu.github.io/2026/errtraffic-panel-seller-wallet/)** (Dec 2026)
+The Polygon contract behind team1's ErrTraffic overlay answers `admin()` with
+the wallet Ctrl-Alt-Intel tied to the kit's seller, which rotates it in the
+same minutes as other customers' panels. Plus every contract of that template
+on Polygon since December 2025, found with a new `prowl topics` scan.
+
 **[OtterCandy's wallet module learned to change who you are paying](https://n4uu.github.io/2026/ottercandy-wallet-module-swaps-recipients/)** (Dec 2026)
 The December build served by team1's panel can rewrite the recipient of EVM,
 Solana and TRON transactions inside six wallet extensions before they ask for
